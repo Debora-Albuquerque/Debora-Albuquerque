@@ -59,9 +59,9 @@ Desenvolvedora de Software e estudante de **Análise e Desenvolvimento de Sistem
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🗓️ <a href="https://github.com/Debora-Albuquerque/cronograma_ferias">Cronograma &amp; Agenda Anual</a></h3>
-      <p>Agenda e painel minimalista estilo macOS offline-first com calendário anual dinâmico, categorias personalizadas e metas mensais.</p>
-      <sub>HTML5 · CSS3 · JavaScript · localStorage · <a href="https://debora-albuquerque.github.io/cronograma_ferias/">Acessar ao vivo</a></sub>
+      <h3>🗓️ <a href="https://github.com/Debora-Albuquerque/cronograma-virtual">Cronograma Virtual</a></h3>
+      <p>Projeto pessoal estilo macOS offline-first pensado para organização de rotina e hábitos, com calendário anual, modo férias, categorias personalizáveis e metas mensais.</p>
+      <sub>HTML5 · CSS3 · JavaScript · localStorage · <a href="https://debora-albuquerque.github.io/cronograma-virtual/">Acessar ao vivo</a></sub>
     </td>
     <td width="50%" valign="top">
       <h3>🌱 <a href="https://github.com/Debora-Albuquerque/GestaoVerdeMVP">Gestão Verde</a></h3>
