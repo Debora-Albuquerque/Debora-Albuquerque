@@ -93,6 +93,14 @@ Desenvolvedora de Software e estudante de **Análise e Desenvolvimento de Sistem
       <sub>HTML · CSS · Dashboard</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🗓️ <a href="https://github.com/Debora-Albuquerque/cronograma_ferias">Cronograma de Férias</a></h3>
+      <p>Painel/widget minimalista estilo macOS offline-first para acompanhar estudos, SaaS, treinos e metas de dezembro.</p>
+      <sub>HTML5 · CSS3 · JavaScript · localStorage</sub>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ---
