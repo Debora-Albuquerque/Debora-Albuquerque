@@ -59,45 +59,45 @@ Desenvolvedora de Software e estudante de **Análise e Desenvolvimento de Sistem
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>🗓️ <a href="https://github.com/Debora-Albuquerque/cronograma_ferias">Cronograma &amp; Agenda Anual</a></h3>
+      <p>Agenda e painel minimalista estilo macOS offline-first com calendário anual dinâmico, categorias personalizadas e metas mensais.</p>
+      <sub>HTML5 · CSS3 · JavaScript · localStorage</sub>
+    </td>
+    <td width="50%" valign="top">
       <h3>🌱 <a href="https://github.com/Debora-Albuquerque/GestaoVerdeMVP">Gestão Verde</a></h3>
       <p>Painel para monitorar hortas, registrar ocorrências de campo e acompanhar clima e riscos agrícolas.</p>
       <sub>React · TypeScript · Firebase · IA</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🌸 <a href="https://github.com/Debora-Albuquerque/ciclo_leve_tentante">CicloLeve</a></h3>
       <p>Acompanhamento simples do ciclo menstrual e apoio ao planejamento de gravidez, com interação por IA.</p>
       <sub>HTML · CSS · JavaScript · Gemini</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🚘 <a href="https://github.com/Debora-Albuquerque/garagem_virtual">Garagem Virtual</a></h3>
       <p>Gestão de veículos, abastecimentos e manutenções com assistente automotivo e dados armazenados localmente.</p>
       <sub>React · TypeScript · Tailwind CSS</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🌍 <a href="https://github.com/Debora-Albuquerque/jornada-viagens">jornada-viagens</a></h3>
       <p>Experiência responsiva para explorar destinos, ofertas e inspirações de viagem.</p>
       <sub>HTML · CSS · Design responsivo</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🎭 <a href="https://github.com/Debora-Albuquerque/Pesquisa-culturama">Pesquisa-culturama</a></h3>
       <p>Interface para pesquisar, organizar e explorar conteúdos culturais de forma acessível.</p>
       <sub>HTML · CSS</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>📊 <a href="https://github.com/Debora-Albuquerque/Tecboard">Tecboard</a></h3>
       <p>Dashboard interativo para visualizar métricas e organizar informações com clareza.</p>
       <sub>HTML · CSS · Dashboard</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗓️ <a href="https://github.com/Debora-Albuquerque/cronograma_ferias">Cronograma &amp; Agenda Anual</a></h3>
-      <p>Agenda e painel minimalista estilo macOS offline-first com calendário anual dinâmico, categorias personalizadas e metas mensais.</p>
-      <sub>HTML5 · CSS3 · JavaScript · localStorage</sub>
     </td>
     <td width="50%" valign="top"></td>
   </tr>
